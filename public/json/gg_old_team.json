@@ -1,6 +1,26 @@
 {
   "people": [
     {
+      "name": "Syprus",
+      "image": "/people/Syprus.webp",
+      "quote": "Artist, Builder, Creator, Dreamer.",
+      "socials": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/@SyprusBuilds"
+        },
+        {
+          "name": "Twitter",
+          "url": "https://x.com/SyprusBuilds"
+        },
+        {
+          "name": "Discord",
+          "url": "https://discord.gg/WaA2rHw4DV"
+        }
+      ],
+      "tags": ["Branding"]
+    },
+    {
       "name": "HeruEdhel",
       "image": "/people/HeruEdhel.webp",
       "tags": ["Developer"],
