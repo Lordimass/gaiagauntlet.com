@@ -10,28 +10,11 @@ export default function Home() {
     return (
         <div className={styles.page}>
             <div className={styles.headerContainer}>
-                <div className={styles.headerBg}/>
                 <div className={styles.header}>
-                    <Image
-                        className={styles.gaia}
-                        src="/branding/gaia.png"
-                        alt="A golden Gaia statue"
-                        width={350}
-                        height={350}
-                    />
                     <Image
                         className={styles.logo}
                         id={styles.ggLogo}
-                        src="/branding/gg_text_glow.png"
-                        alt="Gaia Gauntlet logo"
-                        width={500}
-                        height={300}
-                        priority
-                    />
-                    <Image
-                        className={styles.logo}
-                        id={styles.ggCentredLogo}
-                        src="/branding/gg_text_glow_centred.png"
+                        src="/branding/thankmas/Logo_Thankmas.png"
                         alt="Gaia Gauntlet logo"
                         width={500}
                         height={300}
