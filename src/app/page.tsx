@@ -47,7 +47,14 @@ export default function Home() {
             </div>
 
 
-            <ImageMarquee images={["/twitterPosts/post1.webp", "/twitterPosts/post3.webp", "/twitterPosts/post2.webp", "/twitterPosts/post4.webp"]} />
+            <ImageMarquee images={[
+                "/branding/thankmas/Background.png",
+                "/branding/thankmas/Hytale2026-11-22_19-37-27.png",
+                "/branding/thankmas/Hytale2026-11-22_20-50-41.png",
+                "/branding/thankmas/Hytale2026-12-11_17-03-18.png",
+                "/branding/thankmas/Hytale2026-12-11_16-48-07.png",
+                "/branding/thankmas/Hytale2026-11-27_23-44-43.png",
+                "/branding/thankmas/Hytale2026-12-11_16-47-39.png"]} />
             <main className={styles.main}>
                 <div className={styles.intro}>
                     {/*<h2>Competing Teams</h2>*/}

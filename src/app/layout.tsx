@@ -36,7 +36,7 @@ export default function RootLayout({
         <div className={"page-top-spacer"}/>
         <Navbar expand="lg" fixed={"top"}>
             <NavbarBrand href="/">
-                <Image src={"/branding/5_point_tree.svg"} alt={""} width={48} height={48} />
+                <Image src={"/branding/thankmas/Logo_Thankmas_Icon.png"} alt={""} width={48} height={48} />
             </NavbarBrand>
             <NavbarToggle />
             <NavbarCollapse className="justify-content-end">
