@@ -4,9 +4,7 @@
       "name": "Ikari",
       "image": "/people/Ikari.webp",
       "quote": "I play Hytale or something and manage projects",
-      "tags": [
-        "Project Lead"
-      ],
+      "tags": ["Project Lead"],
       "socials": [
         {
           "name": "YouTube",
@@ -36,7 +34,7 @@
           "url": "https://twitch.tv/oatman5000"
         }
       ],
-      "tags": ["Server Operations", "Modeller", "Texturer"]
+      "tags": ["Server Operations"]
     },
     {
       "name": "Preston",
@@ -72,7 +70,7 @@
           "url": "https://x.com/Farrens_Tale"
         }
       ],
-      "tags": ["Builder", "Texturer"]
+      "tags": ["Builder"]
     },
     {
       "name": "Lordimass",
@@ -101,7 +99,7 @@
         }
       ],
       "tags": [
-        "Dev Lead", "Builder", "Modeller", "Animator"
+        "Dev Lead", "Builder"
       ]
     },
     {
@@ -118,7 +116,7 @@
           "url": "https://www.curseforge.com/hytale/mods/pillows-n-plushies"
         }
       ],
-      "tags": ["Modeller", "Animator", "Asset Dev"]
+      "tags": ["Artist", "Asset Dev"]
     },
     {
       "name": "Riprod",
@@ -155,7 +153,7 @@
     {
       "name": "Gindew",
       "image": "/people/Gindew.webp",
-      "tags": ["Modeller", "Animator", "Asset Dev"],
+      "tags": ["Artist", "Asset Dev"],
       "quote": "Who is this HANDSOME Hytale avatar?",
       "socials": [
         {
@@ -184,7 +182,7 @@
       "name": "Mino",
       "image": "/people/Mino.webp",
       "socials": [],
-      "tags": ["Builder"],
+      "tags": ["Artist","Builder"],
       "quote": "Lemon"
     }
   ]
