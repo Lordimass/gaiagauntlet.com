@@ -103,18 +103,26 @@
   .headerTree {
     position: absolute;
     bottom: -33.8%;
+    transition: ease-in-out 200ms transform;
 
     @media screen and (max-width: 850px) {
       display: none;
     }
   }
 
+
   #treeLeft {
     left: 0;
+  }
+  #treeLeft:hover {
+    transform: rotateZ(5deg) translateX(-3%);
   }
 
   #treeRight {
     right: 0;
+  }
+  #treeRight:hover {
+    transform: rotateZ(-5deg) translateX(3%);
   }
 
   img {
@@ -129,6 +137,11 @@
     gap: 5rem;
     z-index: 10;
     filter: drop-shadow(0 0px 2px #fff);
+
+    transition: ease-in-out 200ms filter;
+    img:hover {
+      filter: drop-shadow(0 0px 3px #fff);
+    }
 
     @media screen and (max-width: 800px) {
       gap: 1rem;
