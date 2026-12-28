@@ -27,7 +27,7 @@
   border-bottom-right-radius: 1rem;
   border-bottom-left-radius: 1rem;
   box-shadow: 0 5px 10px #000;
-  background-image: url("/branding/thankmas/background.png");
+  background-image: url("/branding/above-portal.webp");
   background-size: cover;
   background-position-x: center;
   background-position-y: 0;
@@ -63,6 +63,7 @@
 #ggLogo {
   width: 40rem;
   height: auto;
+  filter: drop-shadow(0 0px 10px #fff);
 }
 
 .mainHeader {

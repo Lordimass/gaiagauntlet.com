@@ -6,6 +6,17 @@ import staff from "../../public/json/gg_team.json"
 import special_thanks from "../../public/json/special_thanks.json"
 import old_staff from "../../public/json/gg_old_team.json"
 
+const CAROUSEL_IMAGES: string[] = [
+    "/screenshots/Hytale2026-11-22_19-37-27.webp",
+    "/screenshots/post1.webp",
+    "/screenshots/Hytale2026-12-11_16-47-39.webp",
+    "/screenshots/post2.webp",
+    "/screenshots/Hytale2026-11-22_20-50-41.webp",
+    "/screenshots/post3.webp",
+    "/branding/thankmas/Background.png",
+    "/screenshots/post4.webp"
+]
+
 export default function Home() {
     return (
         <div className={styles.page}>
@@ -14,7 +25,7 @@ export default function Home() {
                     <Image
                         className={styles.logo}
                         id={styles.ggLogo}
-                        src="/branding/thankmas/Logo_Thankmas.png"
+                        src="/branding/Logo.png"
                         alt="Gaia Gauntlet logo"
                         width={500}
                         height={300}
@@ -47,14 +58,7 @@ export default function Home() {
             </div>
 
 
-            <ImageMarquee images={[
-                "/branding/thankmas/Background.png",
-                "/branding/thankmas/Hytale2026-11-22_19-37-27.png",
-                "/branding/thankmas/Hytale2026-11-22_20-50-41.png",
-                "/branding/thankmas/Hytale2026-12-11_17-03-18.png",
-                "/branding/thankmas/Hytale2026-12-11_16-48-07.png",
-                "/branding/thankmas/Hytale2026-11-27_23-44-43.png",
-                "/branding/thankmas/Hytale2026-12-11_16-47-39.png"]} />
+            <ImageMarquee images={CAROUSEL_IMAGES} />
             <main className={styles.main}>
                 <div className={styles.intro}>
                     {/*<h2>Competing Teams</h2>*/}

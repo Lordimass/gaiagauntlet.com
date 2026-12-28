@@ -12,7 +12,6 @@
   width: max-content;
   max-height: calc(100% - 32px) !important;
   height: calc(100% - 32px) !important;
-  animation: scroll 100s linear infinite;
 }
 
 .item {
