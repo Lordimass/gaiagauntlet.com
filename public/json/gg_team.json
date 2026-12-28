@@ -184,6 +184,25 @@
       "socials": [],
       "tags": ["Artist","Builder"],
       "quote": "Lemon"
+    },
+    {
+      "name": "Beatrix",
+      "image": "/people/Beatrix.webp",
+      "socials": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/@8eatrix"
+        },
+        {
+          "name": "Twitter",
+          "url": "https://x.com/Trix8ea"
+        },
+        {
+          "name": "Website",
+          "url": "https://twitch.tv/trix8ea"
+        }
+      ],
+      "tags": ["Videographer", "Media"]
     }
   ]
 }
