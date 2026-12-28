@@ -12,11 +12,11 @@ export default function Header() {
         const _h = window.innerHeight/2;
         const _mouseX = e.clientX;
         const _mouseY = e.clientY;
-        const _depth1 = `${130}% ${50 - (_mouseY - _h) * 0.01}%`;
-        const _depth2 = `${30 - (_mouseX - _w) * 0.01}% ${50 - (_mouseY - _h) * 0.01}%`;
-        const _depth3 = `${0 - (_mouseX - _w) * 0.01}% ${- (_mouseY - _h) * 0.015}%`;
-        const _depth4 = `${70 - (_mouseX - _w) * 0.01}% ${- (_mouseY - _h) * 0.012}%`;
-        const _depth5 = `${80 - (_mouseX - _w) * 0.01}% ${-20 - (_mouseY - _h) * 0.017}%`;
+        const _depth1 = `${130 - (_mouseX - _w) * 0.002}% ${50 - (_mouseY - _h) * 0.01}%`;
+        const _depth2 = `${30 - (_mouseX - _w) * 0.001}% ${50 - (_mouseY - _h) * 0.002}%`;
+        const _depth3 = `${0 - (_mouseX - _w) * 0.002}% ${- (_mouseY - _h) * 0.001}%`;
+        const _depth4 = `${70 - (_mouseX - _w) * 0.002}% ${- (_mouseY - _h) * 0.001}%`;
+        const _depth5 = `${80 - (_mouseX - _w) * 0.001}% ${-20 - (_mouseY - _h) * 0.002}%`;
         header.style.backgroundPosition = `${_depth1}, ${_depth2}, ${_depth3}, ${_depth4}, ${_depth5}`;
     }
 
