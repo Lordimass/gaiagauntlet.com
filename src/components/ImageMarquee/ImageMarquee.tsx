@@ -8,7 +8,7 @@ interface Props {
 export default function ImageMarquee({ images }: Props) {
     shuffle(images)
     const duplicatedImages = [...images, ...images, ...images, ...images, ...images, ...images];
-    
+
     return (
         <div className="wrapper-marquee">
             <div className="marquee-border" id="top-marquee-border" aria-hidden="true"/>

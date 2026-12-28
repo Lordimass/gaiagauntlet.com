@@ -1,15 +1,10 @@
 @import 'bootstrap/dist/css/bootstrap.min.css';
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.btn {
+  --bs-btn-bg: goldenrod !important;
+  --bs-btn-hover-bg: #b86e0e !important;
+  --bs-btn-border-width: 0;
 }
 
 html {

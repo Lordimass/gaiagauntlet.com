@@ -11,9 +11,6 @@ export default function Creators({
     textType?: "default" | "quote";
 
 }) {
-    // TODO: Add a "GitHub" option for socials. Needs a new icon making, otherwise I'd just do it now :P
-    // TODO: Add "Twitch" option.
-
     return <div className={"creators"}>
         {people.map(creator => {
             const socials = creator.socials ? <div className="socials">

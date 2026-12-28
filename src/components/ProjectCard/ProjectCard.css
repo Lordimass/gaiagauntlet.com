@@ -1,0 +1,93 @@
+.projectCard {
+  --project-card-padding: 15px;
+
+  min-height: 330px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--project-card-padding);
+  box-shadow: 0 0 10px gold;
+  border-radius: 8px;
+  background-color: var(--bs-body-bg);
+  overflow: hidden;
+
+  h3 {
+    overflow-wrap: break-word;
+  }
+
+  .project-card-image {
+    background-image: url("/branding/Placeholder_Square.webp");
+    position: relative;
+    left: calc(-1 * var(--project-card-padding));
+    top: calc(-1 * var(--project-card-padding));
+    width: calc(100% + 2 * var(--project-card-padding));
+
+    overflow: hidden;
+    filter: drop-shadow(0px 2px 6px rgba(0, 0, 0, 0.5));
+  }
+
+  img {
+    filter: drop-shadow(0px 2px 6px black);
+    position: relative;
+    left: calc(-1 * var(--project-card-padding));
+    top: calc(-1 * var(--project-card-padding));
+    width: calc(100% + 2 * var(--project-card-padding));
+    max-width: none;
+    height: auto;
+    margin-bottom: calc(-1 * var(--project-card-padding))
+  }
+
+  .project-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  @media screen and (orientation: portrait) {
+    --project-card-padding: 10px;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100%;
+
+    .project-card-image {
+      height: 100px;
+      min-height: 100px;
+      width: 100px;
+      left: 0;
+      border-radius: var(--bs-border-radius);
+      min-width: 100px;
+    }
+
+    .project-card-info {
+      p {
+        font-size: 15px;
+      }
+
+    }
+    .btn {
+      width: 100%;
+    }
+
+  }
+}
+
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tagRow span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f6f8fb;
+  color: #3b4656;
+  font-size: 0.84rem;
+}
+
+.projectCard a {
+  font-weight: 900;
+}

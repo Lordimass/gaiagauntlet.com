@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="210mm"
+   viewBox="0 0 210 210"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="CameraSequenceAssets.svg"
+   inkscape:export-filename="CameraSequenceAssets.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.80504821"
+     inkscape:cx="298.11879"
+     inkscape:cy="366.43768"
+     inkscape:window-width="2431"
+     inkscape:window-height="1417"
+     inkscape:window-x="2041"
+     inkscape:window-y="87"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#cd4653;stop-opacity:1;"
+         offset="0.0011723"
+         id="stop2" />
+      <stop
+         style="stop-color:#e4b595;stop-opacity:1;"
+         offset="1"
+         id="stop1" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="105.23239"
+       y1="209.76761"
+       x2="105.23239"
+       y2="0.88732392"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:url(#linearGradient2);fill-opacity:1;stroke-width:0.0501185;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.4;paint-order:stroke fill markers"
+       id="rect1"
+       width="210"
+       height="210"
+       x="0"
+       y="0" />
+    <g
+       id="g4"
+       inkscape:label="Cam"
+       transform="translate(12.867558,1.1197166)">
+      <rect
+         style="opacity:1;fill:#ffffff;fill-opacity:1;stroke-width:0.178719;paint-order:stroke fill markers"
+         id="rect3"
+         width="103.82693"
+         height="71.112679"
+         x="26.957747"
+         y="68.323944"
+         ry="6.9826398" />
+      <path
+         sodipodi:type="star"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;stroke-width:0.223;paint-order:stroke fill markers"
+         id="path5"
+         inkscape:flatsided="true"
+         sodipodi:sides="3"
+         sodipodi:cx="238.49503"
+         sodipodi:cy="66.45565"
+         sodipodi:r1="78.344856"
+         sodipodi:r2="39.172428"
+         sodipodi:arg1="0.52359878"
+         sodipodi:arg2="1.5707963"
+         inkscape:rounded="0.05"
+         inkscape:randomized="0.013"
+         d="m 306.77882,105.87259 c -3.3736,5.92504 -131.92103,5.6609 -135.41077,-0.13048 -3.48973,-5.79138 59.50938,-117.279474 66.28812,-117.188841 6.77874,0.09063 72.49624,111.394284 69.12265,117.319321 z"
+         transform="matrix(0,-0.46563883,0.46563883,0,105.99269,215.19885)"
+         inkscape:transform-center-x="7.9521415"
+         inkscape:transform-center-y="-0.26602994" />
+    </g>
+  </g>
+</svg>

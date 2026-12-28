@@ -39,12 +39,13 @@ export default function RootLayout({
                 <Image src={"/branding/Icon_Blur.png"} id={"navbar-icon"} alt={"GG Icon"} width={48} height={48} />
             </NavbarBrand>
             <NavbarToggle />
-            <NavbarCollapse className="justify-content-end">
+            <NavbarCollapse className="justify-content-end gap-4">
                 <NavDropdown title={"People"}>
                     <DropdownItem href={"/#team"}>Staff</DropdownItem>
                     <DropdownItem href={"/#contributors"}>Contributors</DropdownItem>
                     <DropdownItem href={"/#previous-staff"}>Previous Staff</DropdownItem>
                 </NavDropdown>
+                <NavLink href={"/#projects"}>Mods</NavLink>
             </NavbarCollapse>
         </Navbar>
         {children}

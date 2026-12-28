@@ -5,6 +5,7 @@ import ImageMarquee from "@/components/ImageMarquee/ImageMarquee";
 import staff from "../../public/json/gg_team.json"
 import special_thanks from "../../public/json/special_thanks.json"
 import old_staff from "../../public/json/gg_old_team.json"
+import ProjectCard, {Project} from "@/components/ProjectCard/ProjectCard";
 
 const CAROUSEL_IMAGES: string[] = [
     "/screenshots/Hytale2026-11-22_19-37-27.webp",
@@ -15,6 +16,33 @@ const CAROUSEL_IMAGES: string[] = [
     "/screenshots/post3.webp",
     "/branding/thankmas/Background.png",
     "/screenshots/post4.webp"
+]
+
+const PROJECTS: Project[] = [
+    {
+        name: "Gauntlet",
+        description: "Abstracted game logic library for our games. Create your own minigames for Hytale using our custom tooling! ",
+        href: "https://www.curseforge.com/hytale/mods/gauntlet",
+        image: "/branding/mods/Icon_Gauntlet.png",
+    },
+    {
+        name: "Camera Sequence Assets",
+        description: "An asset based tool for creating cutscenes. Designed for cameras, but supports complex sequencing.",
+        href: "https://www.curseforge.com/hytale/mods/camera-sequence-assets",
+        image: "/branding/mods/CameraSequenceAssets.svg",
+    },
+    {
+        name: "Simple Snowballs",
+        description: "They're snowballs, what more could you want? As featured in the Gaia Gauntlet Thanksmas Event \"How the Trork stole Thankmas\"",
+        href: "https://www.curseforge.com/hytale/mods/simple-snowballs",
+        image: "/branding/mods/SimpleSnowballs.png",
+    },
+    {
+        name: "Loot Fountains",
+        description: "Adds functionality for custom chests which release their loot as dropped items instead of providing an interface.",
+        href: "https://www.curseforge.com/hytale/mods/loot-fountains",
+        image: "/branding/mods/Loot Fountains.svg",
+    }
 ]
 
 export default function Home() {
@@ -59,17 +87,36 @@ export default function Home() {
 
 
             <ImageMarquee images={CAROUSEL_IMAGES} />
+
             <main className={styles.main}>
+
+
+
                 <div className={styles.intro}>
+                    <hr/>
+                    <h2>Gaia Gauntlet Mods</h2>
+                    <p>
+                        Running events like these requires a lot of infrastructure. Most of which, players are
+                        (hopefully) unaware of. But if you want to make games in Hytale like ours, or find a use case
+                        for our tools, they're all open source and available to download below! Enjoy :)
+                    </p>
+                    <div id="projects" className={styles.projects}>
+                        {PROJECTS.map((proj, i) => <ProjectCard key={i} proj={proj}/>)}
+                    </div>
+                    <hr/>
+
                     {/*<h2>Competing Teams</h2>*/}
                     {/*<Teams/>*/}
+
                     <h2 id={"team"}>The GG Team</h2>
                     <Creators people={staff.people} textType={"quote"}/>
+
                     <h2 id={"contributors"}>With special thanks to...</h2>
                     <p>
                         We wouldn&#39;t be able to do this without help from the community. Thank you everyone!
                     </p>
                     <Creators people={special_thanks.people} theme={"silver"}/>
+
                     <h2 id={"previous-staff"}>Previous Staff</h2>
                     <p>
                         Some people have contributed to Gaia Gauntlet immensely, but are unfortunately not part of our
