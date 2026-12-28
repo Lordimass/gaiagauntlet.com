@@ -30,7 +30,7 @@
           "url": "https://youtube.com/@oatman5000?si=HOEDh097ujH86kaS"
         },
         {
-          "name": "Website",
+          "name": "Twitch",
           "url": "https://twitch.tv/oatman5000"
         }
       ],
@@ -50,7 +50,7 @@
           "url": "https://x.com/OrbisArchitect"
         },
         {
-          "name": "Website",
+          "name": "Twitch",
           "url": "https://twitch.tv/hytale_preston"
         }
       ],
@@ -90,8 +90,12 @@
           "url": "https://www.youtube.com/@lordimass"
         },
         {
-          "name": "Discord",
-          "url": "https://discord.com/users/969949353605230604"
+          "name": "CurseForge",
+          "url": "https://www.curseforge.com/members/lordimass/projects"
+        },
+        {
+          "name": "Github",
+          "url": "https://github.com/Lordimass"
         }
       ],
       "tags": [
@@ -108,7 +112,7 @@
           "url": "https://x.com/oruuke"
         },
         {
-          "name": "Website",
+          "name": "CurseForge",
           "url": "https://www.curseforge.com/hytale/mods/pillows-n-plushies"
         }
       ],
@@ -125,7 +129,7 @@
           "url": "https://x.com/ItsRiprod"
         },
         {
-          "name": "Website",
+          "name": "CurseForge",
           "url": "https://www.curseforge.com/members/itsriprod/projects"
         }
       ]
@@ -194,7 +198,7 @@
           "url": "https://x.com/Trix8ea"
         },
         {
-          "name": "Website",
+          "name": "Twitch",
           "url": "https://twitch.tv/trix8ea"
         }
       ],
