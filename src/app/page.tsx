@@ -6,6 +6,7 @@ import staff from "../../public/json/gg_team.json"
 import special_thanks from "../../public/json/special_thanks.json"
 import old_staff from "../../public/json/gg_old_team.json"
 import ProjectCard, {Project} from "@/components/ProjectCard/ProjectCard";
+import Header from "@/app/Header";
 
 const CAROUSEL_IMAGES: string[] = [
     "/screenshots/Hytale2026-11-22_19-37-27.webp",
@@ -46,21 +47,11 @@ const PROJECTS: Project[] = [
 ]
 
 export default function Home() {
+
     return (
         <div className={styles.page}>
-            <div className={styles.headerContainer}>
-                <div className={styles.header}>
-                    <Image
-                        className={styles.logo}
-                        id={styles.ggLogo}
-                        src="/branding/Logo.png"
-                        alt="Gaia Gauntlet logo"
-                        width={500}
-                        height={300}
-                        priority
-                    />
-                </div>
-            </div>
+            <Header/>
+
             <div className={styles.mainHeader}>
                 <Image
                     src="/uiElements/ContainerDecoration.png"
@@ -76,6 +67,26 @@ export default function Home() {
                         alt={"An icon of a five point tree with nodes at the end of each branch."}
                     />
                 </div>
+                <Image
+                    className={styles.headerTree}
+                    id={styles.treeLeft}
+                    src="/oilPaintAssets/leftTree.png"
+                    alt={""}
+                    aria-disabled={true}
+                    width={450}
+                    height={500}
+                    priority
+                />
+                <Image
+                    className={styles.headerTree}
+                    id={styles.treeRight}
+                    src="/oilPaintAssets/RightTree.png"
+                    alt={""}
+                    aria-disabled={true}
+                    width={450}
+                    height={500}
+                    priority
+                />
 
                 <Image
                     src="/uiElements/ContainerDecoration.png"
@@ -85,13 +96,9 @@ export default function Home() {
                 />
             </div>
 
-
             <ImageMarquee images={CAROUSEL_IMAGES} />
 
             <main className={styles.main}>
-
-
-
                 <div className={styles.intro}>
                     <hr/>
                     <h2>Gaia Gauntlet Mods</h2>

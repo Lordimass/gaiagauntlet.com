@@ -33,7 +33,6 @@ export default function RootLayout({
     return (
         <html lang="en" data-bs-theme="dark">
         <body>
-        <div className={"page-top-spacer"}/>
         <Navbar expand="lg" fixed={"top"}>
             <NavbarBrand href="/">
                 <Image src={"/branding/Icon_Blur.png"} id={"navbar-icon"} alt={"GG Icon"} width={48} height={48} />
