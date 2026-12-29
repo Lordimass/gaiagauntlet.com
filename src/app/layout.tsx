@@ -39,12 +39,9 @@ export default function RootLayout({
             </NavbarBrand>
             <NavbarToggle />
             <NavbarCollapse className="justify-content-end gap-4">
-                <NavDropdown title={"People"}>
-                    <DropdownItem href={"/#team"}>Staff</DropdownItem>
-                    <DropdownItem href={"/#contributors"}>Contributors</DropdownItem>
-                    <DropdownItem href={"/#previous-staff"}>Previous Staff</DropdownItem>
-                </NavDropdown>
                 <NavLink href={"/#projects"}>Mods</NavLink>
+                <span className="navbar-split" style={{userSelect: "none"}}>|</span>
+                <NavLink href={"/about-us"}>About Us</NavLink>
             </NavbarCollapse>
         </Navbar>
         {children}

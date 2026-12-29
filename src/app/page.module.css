@@ -6,21 +6,6 @@
   justify-content: center;
 }
 
-.main {
-  --main-padding: 2rem;
-  display: flex;
-  flex: 1;
-  max-width: max(1300px, 100vw);
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  padding: var(--main-padding) var(--main-padding);
-
-  @media screen and (max-width: 800px) {
-    padding: 2rem 0.5rem;
-  }
-}
-
 .headerContainer {
   overflow: hidden;
   width: 100%;
@@ -164,19 +149,6 @@
 
   >:last-child {
     bottom: -30px;
-  }
-}
-
-.intro {
-  display: flex;
-  flex-direction: column;
-  text-align: left;
-  gap: 24px;
-  width: 100%;
-
-  h2, p {
-    align-self: center;
-    margin: 0;
   }
 }
 
