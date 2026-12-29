@@ -35,7 +35,7 @@ const PROJECTS: Project[] = [
     },
     {
         name: "Simple Snowballs",
-        description: "They're snowballs, what more could you want? As featured in the Gaia Gauntlet Thanksmas Event \"How the Trork stole Thankmas\"",
+        description: "They're snowballs, what more could you want? As featured in the Gaia Gauntlet Thanksmas Event \"How the Trinch stole Thankmas\"",
         href: "https://www.curseforge.com/hytale/mods/simple-snowballs",
         githubHref: "https://github.com/Gaia-Gauntlet/Snowballs",
         image: "/branding/mods/SimpleSnowballs.png",
