@@ -164,7 +164,7 @@
     },
     {
       "name": "PseudoAle",
-      "image": "/people/PseudoElephant.webp",
+      "image": "/people/Ale.webp",
       "socials": [
         {
           "name": "Twitter",
@@ -180,7 +180,7 @@
     },
     {
       "name": "Mino",
-      "image": "/people/Mino.webp",
+      "image": "/people/Mino.gif",
       "socials": [],
       "tags": ["Artist","Builder"],
       "quote": "Lemon"
