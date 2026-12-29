@@ -9,6 +9,7 @@ export interface Project {
     description: string
     tags?: string[]
     href: string
+    githubHref?: string
 }
 
 export default function ProjectCard({proj}: {proj: Project}) {
@@ -27,7 +28,16 @@ export default function ProjectCard({proj}: {proj: Project}) {
             <div className="tagRow">
                 {proj.tags?.map((tag) => <span key={tag}>{tag}</span>)}
             </div>
-            <Button href={proj.href}>Open project</Button>
+            <div className={"project-buttons"}>
+                <Button href={proj.href} className="project-link">Open project</Button>
+                {proj.githubHref ?
+                    <Button href={proj.githubHref} className={"github-button"}>
+                        <Image src="/icons/Github.png" width={32} height={32} alt={"Github Icon"}/>
+                    </Button>
+                    : null}
+
+            </div>
+
         </div>
     </article>
 }

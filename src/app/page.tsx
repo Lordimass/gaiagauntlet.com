@@ -24,24 +24,28 @@ const PROJECTS: Project[] = [
         name: "Gauntlet",
         description: "Abstracted game logic library for our games. Create your own minigames for Hytale using our custom tooling! ",
         href: "https://www.curseforge.com/hytale/mods/gauntlet",
+        githubHref: "https://github.com/Gaia-Gauntlet/Gauntlet",
         image: "/branding/mods/Icon_Gauntlet.png",
     },
     {
         name: "Camera Sequence Assets",
         description: "An asset based tool for creating cutscenes. Designed for cameras, but supports complex sequencing.",
         href: "https://www.curseforge.com/hytale/mods/camera-sequence-assets",
+        githubHref: "https://github.com/Gaia-Gauntlet/Camera-Sequence-Assets",
         image: "/branding/mods/CameraSequenceAssets.svg",
     },
     {
         name: "Simple Snowballs",
         description: "They're snowballs, what more could you want? As featured in the Gaia Gauntlet Thanksmas Event \"How the Trork stole Thankmas\"",
         href: "https://www.curseforge.com/hytale/mods/simple-snowballs",
+        githubHref: "https://github.com/Gaia-Gauntlet/Snowballs",
         image: "/branding/mods/SimpleSnowballs.png",
     },
     {
         name: "Loot Fountains",
         description: "Adds functionality for custom chests which release their loot as dropped items instead of providing an interface.",
         href: "https://www.curseforge.com/hytale/mods/loot-fountains",
+        githubHref: "https://github.com/Gaia-Gauntlet/Loot-Fountains",
         image: "/branding/mods/Loot Fountains.svg",
     }
 ]
@@ -102,44 +106,53 @@ export default function Home() {
 
             <main className={styles.main}>
                 <div className={styles.intro}>
-                    <hr/>
-                    <h2>Gaia Gauntlet Mods</h2>
-                    <p>
-                        Running events like these requires a lot of infrastructure. Most of which, players are
-                        (hopefully) unaware of. But if you want to make games in Hytale like ours, or find a use case
-                        for our tools, they're all open source and available to download below! Enjoy :)
-                    </p>
-                    <div id="projects" className={styles.projects}>
-                        {PROJECTS.map((proj, i) => <ProjectCard key={i} proj={proj}/>)}
+                    <div className={"info-box"}>
+                        <h2>Gaia Gauntlet Mods</h2>
+                        <p>
+                            Running events like these requires a lot of infrastructure. Most of which, players are
+                            (hopefully) unaware of. But if you want to make games in Hytale like ours, or find a use case
+                            for our tools, they&#39;re all open source and available to download below! Enjoy :)
+                        </p>
+                        <div id="projects" className={styles.projects}>
+                            {PROJECTS.map((proj, i) => <ProjectCard key={i} proj={proj}/>)}
+                        </div>
                     </div>
                     <hr/>
 
                     {/*<h2>Competing Teams</h2>*/}
                     {/*<Teams/>*/}
 
-                    <h2 id={"team"}>The GG Team</h2>
-                    <Creators people={staff.people} textType={"quote"}/>
+                    <div className={"info-box"}>
+                        <h2 id={"team"}>The GG Team</h2>
+                        <Creators people={staff.people} textType={"quote"}/>
+                    </div>
 
-                    <h2 id={"contributors"}>With special thanks to...</h2>
-                    <p>
-                        We wouldn&#39;t be able to do this without help from the community. Thank you everyone!
-                    </p>
-                    <Creators people={special_thanks.people} theme={"silver"}/>
+                    <div className="info-box">
+                        <h2 id={"contributors"}>With special thanks to...</h2>
+                        <p>
+                            We wouldn&#39;t be able to do this without help from the community. Thank you everyone!
+                        </p>
+                        <Creators people={special_thanks.people} theme={"silver"}/>
+                    </div>
 
-                    <h2 id={"previous-staff"}>Previous Staff</h2>
-                    <p>
-                        Some people have contributed to Gaia Gauntlet immensely, but are unfortunately not part of our
-                        core team any longer. That doesn&#39;t mean we don&#39;t still want to say thank you though!
-                    </p>
-                    <Creators people={old_staff.people} textType={"quote"}/>
+                    <div className="info-box">
+                        <h2 id={"previous-staff"}>Previous Staff</h2>
+                        <p>
+                            Some people have contributed to Gaia Gauntlet immensely, but are unfortunately not part of our
+                            core team any longer. That doesn&#39;t mean we don&#39;t still want to say thank you though!
+                        </p>
+                        <Creators people={old_staff.people} textType={"quote"}/>
+                    </div>
 
-                    <blockquote>
-                        &#34;I&#39;m just one part of the team of people who work on making Gaia Gauntlet a reality. We all do
-                        this out of passion and love for the community, and none of us are paid, so we really appreciate
-                        your support. Thank you to everyone who contributed to making this project a reality, you&#39;re
-                        all amazing!&#34;
-                    </blockquote>
-                    <p className={"align-self-start"}>- Lordimass</p>
+                    <div className="info-box">
+                        <blockquote>
+                            &#34;I&#39;m just one part of the team of people who work on making Gaia Gauntlet a reality. We all do
+                            this out of passion and love for the community, and none of us are paid, so we really appreciate
+                            your support. Thank you to everyone who contributed to making this project a reality, you&#39;re
+                            all amazing!&#34;
+                        </blockquote>
+                        <p className={"align-self-start"}>- Lordimass</p>
+                    </div>
                 </div>
             </main>
         </div>
