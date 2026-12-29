@@ -59,7 +59,7 @@ export default function Home() {
                     aria-hidden="true"
                     alt=""
                 />
-                <div>
+                <div id={styles.mainHeaderText}>
                     <h1>One event.<br/> Countless creators.<br/> One champion.</h1>
                     <Image
                         src="/branding/5_point_tree.svg"
@@ -67,27 +67,29 @@ export default function Home() {
                         alt={"An icon of a five point tree with nodes at the end of each branch."}
                     />
                 </div>
-                <Image
-                    className={styles.headerTree}
-                    id={styles.treeLeft}
-                    src="/oilPaintAssets/leftTree.png"
-                    alt={""}
-                    aria-disabled={true}
-                    width={450}
-                    height={500}
-                    priority
-                />
-                <Image
-                    className={styles.headerTree}
-                    id={styles.treeRight}
-                    src="/oilPaintAssets/RightTree.png"
-                    alt={""}
-                    aria-disabled={true}
-                    width={450}
-                    height={500}
-                    priority
-                />
 
+                <div className={styles.treeContainer}>
+                    <Image
+                        className={styles.headerTree}
+                        id={styles.treeLeft}
+                        src="/oilPaintAssets/leftTree.png"
+                        alt={""}
+                        aria-disabled={true}
+                        width={450}
+                        height={500}
+                        priority
+                    />
+                    <Image
+                        className={styles.headerTree}
+                        id={styles.treeRight}
+                        src="/oilPaintAssets/RightTree.png"
+                        alt={""}
+                        aria-disabled={true}
+                        width={450}
+                        height={500}
+                        priority
+                    />
+                </div>
                 <Image
                     src="/uiElements/ContainerDecoration.png"
                     width={200} height={16}

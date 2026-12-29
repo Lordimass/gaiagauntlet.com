@@ -22,6 +22,7 @@ export default function Header() {
 
     useEffect(() => {
         window.addEventListener("mousemove", parallax)
+        return () => window.removeEventListener("mousemove", parallax)
     }, [])
 
     const headerRef = useRef<HTMLDivElement>(null);

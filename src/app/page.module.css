@@ -100,16 +100,25 @@
   width: 100vw;
   box-shadow: 0 5px 5px #000, 0 -5px 5px #000;
 
-  .headerTree {
-    position: absolute;
-    bottom: -33.8%;
-    transition: ease-in-out 200ms transform;
-
-    @media screen and (max-width: 850px) {
-      display: none;
+  .treeContainer {
+    position: relative;
+    width: 100%;
+    align-items: flex-end;
+    bottom: -45px;
+    @media screen and (max-width: 1200px) {
+      top: -165px;
     }
   }
 
+  .headerTree {
+    position: absolute;
+    bottom: 0;
+    transition: ease-in-out 200ms transform;
+
+    @media screen and (max-width: 800px) {
+      display: none;
+    }
+  }
 
   #treeLeft {
     left: 0;
@@ -130,7 +139,7 @@
     height: auto;
   }
 
-  div {
+  #mainHeaderText {
     display: flex;
     align-items: center;
     position: relative;
