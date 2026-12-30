@@ -42,26 +42,24 @@ export default function GameBanner({
         style={{backgroundImage: `url(${bannerImage})`}}
         ref={bannerRef}
     >
-        {alterverses ? <Alterverses/> : null}
         <Image
             src={logoImage}
             className={"gameBannerLogo"}
             alt={"Game Logo"}
             width={800} height={500}
         />
+        {alterverses ? <Alterverses/> : null}
     </div>
 }
 
 function Alterverses() {
-    return <div className={"alterversesTagContainer"}>
-        <div className={"alterversesTag"}>
+    return <div className={"alterversesTag"}>
             <h1>Available on</h1>
             <Image
                 src={"/branding/Logo_Alterverses.webp"}
                 alt={"Alterverses"}
-                width={190}
-                height={50}
+                width={160}
+                height={40}
             />
-        </div>
     </div>
 }

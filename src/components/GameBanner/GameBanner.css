@@ -5,6 +5,12 @@
     align-items: center;
     padding: 1rem 0;
     background-position : 45%;
+    justify-content: space-between;
+
+    @media screen and (max-width: 500px) {
+        justify-content: center;
+        padding: 0;
+    }
 }
 
 .gameBannerLogo {
@@ -12,34 +18,47 @@
     height: auto;
     filter: drop-shadow(2px 6px 4px rgba(0, 0, 0, 0.7));
     transition: ease-in-out 200ms transform;
+
+    @media screen and (max-width: 500px) {
+        justify-content: center;
+        padding: 0;
+        width: 45%;
+    }
 }
 
 .gameBannerLogo:hover {
     transform: scale(1.1);
 }
 
-.alterversesTagContainer {
-    position: relative;
-    align-self: flex-end;
-    left: 100%;
-    bottom: 0;
-    width: 0;
-}
-
 .alterversesTag {
+    align-self: flex-end;
     display: flex;
     width: max-content;
     align-items: center;
-    gap: 1ch;
+    gap: 0.5ch;
 
-    position: absolute;
-    bottom: -0.5rem;
-    right: 0.5rem;
-    padding: 0.5rem;
+    padding: 0 0.5rem 0 0.5rem;
+    margin-right: 0.5rem;
     border-radius: 0.5rem;
     background-color: rgba(0, 0, 0, 0.4);
 
+    transition: ease-in-out 200ms scale;
+    user-select: none;
+
     h1 {
-        font-size: 1.5rem;
+        font-size: 120%;
     }
+
+    img {
+        position: relative;
+        bottom: 5px;
+    }
+
+    @media screen and (max-width: 500px) {
+        display: none
+    }
+}
+
+.alterversesTag:hover {
+    scale: 1.1;
 }
