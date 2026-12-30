@@ -106,11 +106,13 @@ export default function Home() {
             <GameBanner
                 bannerImage={"/branding/ez/banner.webp"}
                 logoImage={"/branding/Logo.png"}
+                alterverses={true}
             />
             <GameBanner
                 bannerImage={"/branding/thankmas/banner.webp"}
                 logoImage={"/branding/thankmas/Logo_Thankmas_Subtitled.png"}
                 reverse={true}
+                alterverses={true}
             />
 
             <main className={styles.main}>

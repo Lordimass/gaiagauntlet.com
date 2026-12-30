@@ -17,3 +17,29 @@
 .gameBannerLogo:hover {
     transform: scale(1.1);
 }
+
+.alterversesTagContainer {
+    position: relative;
+    align-self: flex-end;
+    left: 100%;
+    bottom: 0;
+    width: 0;
+}
+
+.alterversesTag {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    gap: 1ch;
+
+    position: absolute;
+    bottom: -0.5rem;
+    right: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: rgba(0, 0, 0, 0.4);
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}

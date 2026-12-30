@@ -1,10 +1,8 @@
 @import 'bootstrap/dist/css/bootstrap.min.css';
 
 
-.btn {
-  --bs-btn-bg: goldenrod !important;
-  --bs-btn-hover-bg: #b86e0e !important;
-  --bs-btn-border-width: 0;
+:root {
+  --translucent-gold: rgb(159 90 0 / 0.2);
 }
 
 html {
@@ -45,17 +43,10 @@ main {
   }
 }
 
-.intro {
-  display: flex;
-  flex-direction: column;
-  text-align: left;
-  gap: 24px;
-  width: 100%;
-
-  h2, p {
-    align-self: center;
-    margin: 0;
-  }
+.btn {
+  --bs-btn-bg: goldenrod !important;
+  --bs-btn-hover-bg: #b86e0e !important;
+  --bs-btn-border-width: 0;
 }
 
 * {
@@ -110,16 +101,23 @@ hr {
   flex-direction: column;
   gap: 1rem;
   backdrop-filter: blur(100px);
-  background-color: rgb(159 90 0 / 0.2);
+  background-color: var(--translucent-gold);
   padding: 2rem 1rem;
   border-radius: 1rem;
 
   width: 100%;
 }
 
-@media screen and (max-width: 990px) {
-  .navbar-split {
-    display: none;
+.intro {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 24px;
+  width: 100%;
+
+  h2, p {
+    align-self: center;
+    margin: 0;
   }
 }
 
@@ -132,4 +130,10 @@ hr {
 
 #navbar-icon {
   filter: drop-shadow(0px 0px 2px #fff);
+}
+
+@media screen and (max-width: 990px) {
+  .navbar-split {
+    display: none;
+  }
 }
