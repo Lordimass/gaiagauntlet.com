@@ -121,7 +121,12 @@ hr {
   }
 }
 
+
 /* ==================== NAVBAR ====================*/
+.navbarSpacer {
+  height: 62px;
+}
+
 .navbar {
   padding: 2px 32px 2px 12px;
   backdrop-filter: blur(3px);

@@ -9,13 +9,17 @@ interface Props {
     bannerImage: string;
     reverse?: boolean;
     alterverses?: boolean;
+    href?: string;
+    forceCentred?: boolean;
+    horizontallyResponsive?: boolean;
 }
 
 export default function GameBanner({
-    bannerImage,
-    logoImage,
+    bannerImage, logoImage, href,
     reverse = false,
     alterverses = false,
+    forceCentred = false,
+    horizontallyResponsive = false,
 }: Props) {
     useEffect(() => {
         function parallax(e: MouseEvent) {
@@ -25,9 +29,11 @@ export default function GameBanner({
             const _h = window.innerHeight/2;
             const _mouseX = e.clientX;
             const _mouseY = e.clientY;
+            const _pos = horizontallyResponsive
+                ? _mouseX - _w : _mouseY - _h
             const _depth = reverse
-                ? `${40 + (_mouseY - _w) * -0.01}%`
-                : `${40 + (_mouseY - _w) * 0.01}%`;
+                ? `${40 + _pos * -0.01}%`
+                : `${50 + _pos * 0.01}%`;
             banner.style.backgroundPosition = `${_depth}`;
         }
         
@@ -35,12 +41,13 @@ export default function GameBanner({
         return () => window.removeEventListener("mousemove", parallax)
     }, [reverse])
 
-    const bannerRef = useRef<HTMLDivElement>(null);
+    const bannerRef = useRef<HTMLAnchorElement>(null);
 
-    return <div
-        className="gameBanner"
+    return <a
+        className={"gameBanner" + (forceCentred ? " forceCentred" : "")}
         style={{backgroundImage: `url(${bannerImage})`}}
         ref={bannerRef}
+        href={href}
     >
         <Image
             src={logoImage}
@@ -49,7 +56,7 @@ export default function GameBanner({
             width={800} height={500}
         />
         {alterverses ? <Alterverses/> : null}
-    </div>
+    </a>
 }
 
 function Alterverses() {
